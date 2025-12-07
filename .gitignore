@@ -1,0 +1,61 @@
+###############################################
+# GLOBAL IGNORE (berlaku untuk frontend & backend)
+###############################################
+
+# Node modules (semua folder)
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+###############################################
+# BACKEND SPECIFIC (belajar-nodejs-restful-api-main)
+###############################################
+
+# Prisma SQLite (kalau pakai SQLite)
+prisma/*.db
+prisma/*.db-journal
+
+# Testing output
+coverage/
+*.sqlite
+
+###############################################
+# FRONTEND SPECIFIC (reactjs-contact-management)
+###############################################
+
+# React build folder
+.react/
+dist/
+build/
+
+# Vite / CRA caches
+.vite/
+.cache/
+
+# VS Code
+.vscode/
+
+###############################################
+# OPTIONAL
+###############################################
+
+# Temporary files
+temp/
+tmp/
