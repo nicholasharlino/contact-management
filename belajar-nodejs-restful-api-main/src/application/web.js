@@ -13,7 +13,7 @@ web.use(
       "https://contact-management-eight-nu.vercel.app",
       "https://contact-management-7i08uj390-nicholas-harlinos-projects.vercel.app",
     ],
-    methods: ["GET", "POST", "PUT", "DELETE"],
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
     credentials: true,
   })
 );
