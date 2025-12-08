@@ -6,7 +6,12 @@ import cors from "cors";
 
 export const web = express();
 web.use(express.json());
-web.use(cors());
+web.use(
+  cors({
+    origin: ["https://contact-management-eight-nu.vercel.app/"],
+    credentials: true,
+  })
+);
 
 web.use(publicRouter);
 web.use(userRouter);
